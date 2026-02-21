@@ -3,9 +3,9 @@
 
 <details>
 <summary>
-  <b>Но все таки, может быть..</b>
+  <b>Но все таки..</b>
 </summary>
 
-Мяу :3
+meow
 
 </details>
